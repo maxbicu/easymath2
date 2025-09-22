@@ -1,0 +1,87 @@
+{
+  "nav": {
+    "home": "Home",
+    "lessons": "Lessons",
+    "progress": "Progress",
+    "logout": "Logout"
+  },
+  "auth": {
+    "login": "Login",
+    "register": "Register",
+    "email": "Email",
+    "password": "Password",
+    "name": "Name",
+    "welcome": "Welcome to EasyMath!",
+    "subtitle": "Learn math with fun and interactive lessons",
+    "loginButton": "Sign In",
+    "registerButton": "Create Account",
+    "switchToRegister": "Don't have an account? Register",
+    "switchToLogin": "Already have an account? Login"
+  },
+  "lessons": {
+    "title": "Math Lessons",
+    "free": "FREE",
+    "paid": "50 MDL",
+    "locked": "Locked",
+    "completed": "Completed",
+    "inProgress": "In Progress",
+    "watchVideo": "Watch Video",
+    "takeQuiz": "Take Quiz",
+    "buyLesson": "Buy Lesson",
+    "lessonComplete": "Lesson Complete!",
+    "nextLesson": "Next Lesson"
+  },
+  "quiz": {
+    "title": "Quiz Time!",
+    "question": "Question",
+    "of": "of",
+    "submit": "Submit Answer",
+    "next": "Next Question",
+    "finish": "Finish Quiz",
+    "correct": "Correct!",
+    "incorrect": "Incorrect",
+    "tryAgain": "Try Again",
+    "explanation": "Explanation:",
+    "score": "Your Score:",
+    "excellent": "Excellent!",
+    "good": "Good job!",
+    "needsPractice": "Keep practicing!",
+    "retakeQuiz": "Retake Quiz",
+    "continueToNext": "Continue to Next Lesson"
+  },
+  "progress": {
+    "title": "Your Progress",
+    "lessonsCompleted": "Lessons Completed",
+    "totalScore": "Total Score",
+    "badges": "Badges Earned",
+    "stars": "Stars Collected",
+    "achievements": "Achievements",
+    "firstSteps": "First Steps",
+    "quickLearner": "Quick Learner",
+    "mathStar": "Math Star",
+    "perfectScore": "Perfect Score",
+    "dedicated": "Dedicated Student"
+  },
+  "payment": {
+    "title": "Purchase Lesson",
+    "price": "Price: 50 MDL",
+    "cardNumber": "Card Number",
+    "expiryDate": "Expiry Date",
+    "cvv": "CVV",
+    "cardHolder": "Card Holder Name",
+    "payNow": "Pay Now",
+    "cancel": "Cancel",
+    "processing": "Processing payment...",
+    "success": "Payment successful!",
+    "error": "Payment failed. Please try again."
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "retry": "Retry",
+    "close": "Close",
+    "continue": "Continue",
+    "back": "Back",
+    "language": "Language"
+  }
+}

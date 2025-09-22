@@ -1,0 +1,26 @@
+#!/bin/bash
+echo "🎓 Starting EasyMath Learning Platform..."
+echo "======================================="
+echo ""
+echo "📱 Platform Features:"
+echo "   • 10 Interactive Math Lessons"
+echo "   • Lesson 1: FREE access"
+echo "   • Lessons 2-10: 50 MDL each"
+echo "   • Interactive quizzes with feedback"
+echo "   • Progress tracking with stars & badges"
+echo "   • English & Romanian language support"
+echo "   • Child-friendly responsive design"
+echo ""
+echo "🔐 Demo Login:"
+echo "   Email: Any valid email (e.g., demo@easymath.com)"
+echo "   Password: Any password (e.g., demo123)"
+echo ""
+echo "💳 Demo Payment:"
+echo "   Use any card details - no real payment processed"
+echo ""
+echo "🌐 Opening browser at http://localhost:3000"
+echo "   Press Ctrl+C to stop the development server"
+echo ""
+
+# Start the development server
+npm start

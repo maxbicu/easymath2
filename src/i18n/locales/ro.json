@@ -1,0 +1,87 @@
+{
+  "nav": {
+    "home": "Acasă",
+    "lessons": "Lecții",
+    "progress": "Progres",
+    "logout": "Deconectare"
+  },
+  "auth": {
+    "login": "Conectare",
+    "register": "Înregistrare",
+    "email": "Email",
+    "password": "Parolă",
+    "name": "Nume",
+    "welcome": "Bun venit la EasyMath!",
+    "subtitle": "Învață matematica prin lecții distractive și interactive",
+    "loginButton": "Conectează-te",
+    "registerButton": "Creează cont",
+    "switchToRegister": "Nu ai cont? Înregistrează-te",
+    "switchToLogin": "Ai deja cont? Conectează-te"
+  },
+  "lessons": {
+    "title": "Lecții de Matematică",
+    "free": "GRATUIT",
+    "paid": "50 MDL",
+    "locked": "Blocat",
+    "completed": "Completat",
+    "inProgress": "În progres",
+    "watchVideo": "Urmărește video",
+    "takeQuiz": "Fă testul",
+    "buyLesson": "Cumpără lecția",
+    "lessonComplete": "Lecție completă!",
+    "nextLesson": "Următoarea lecție"
+  },
+  "quiz": {
+    "title": "Timpul testului!",
+    "question": "Întrebarea",
+    "of": "din",
+    "submit": "Trimite răspunsul",
+    "next": "Următoarea întrebare",
+    "finish": "Finalizează testul",
+    "correct": "Corect!",
+    "incorrect": "Incorect",
+    "tryAgain": "Încearcă din nou",
+    "explanation": "Explicație:",
+    "score": "Scorul tău:",
+    "excellent": "Excelent!",
+    "good": "Bună treabă!",
+    "needsPractice": "Continuă să exersezi!",
+    "retakeQuiz": "Refă testul",
+    "continueToNext": "Continuă la următoarea lecție"
+  },
+  "progress": {
+    "title": "Progresul tău",
+    "lessonsCompleted": "Lecții completate",
+    "totalScore": "Scor total",
+    "badges": "Insigne câștigate",
+    "stars": "Stele colectate",
+    "achievements": "Realizări",
+    "firstSteps": "Primii pași",
+    "quickLearner": "Învățăcel rapid",
+    "mathStar": "Stea matematică",
+    "perfectScore": "Scor perfect",
+    "dedicated": "Student dedicat"
+  },
+  "payment": {
+    "title": "Cumpără lecția",
+    "price": "Preț: 50 MDL",
+    "cardNumber": "Numărul cardului",
+    "expiryDate": "Data expirării",
+    "cvv": "CVV",
+    "cardHolder": "Numele posesorului cardului",
+    "payNow": "Plătește acum",
+    "cancel": "Anulează",
+    "processing": "Se procesează plata...",
+    "success": "Plata a fost efectuată cu succes!",
+    "error": "Plata a eșuat. Te rugăm să încerci din nou."
+  },
+  "common": {
+    "loading": "Se încarcă...",
+    "error": "Ceva nu a mers bine",
+    "retry": "Încearcă din nou",
+    "close": "Închide",
+    "continue": "Continuă",
+    "back": "Înapoi",
+    "language": "Limba"
+  }
+}
